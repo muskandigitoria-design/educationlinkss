@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Join Now</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ------------------ CSS ------------------- -->
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:Poppins,Arial,sans-serif;
+    background:#ffffff;
+    text-align:center;
+    padding:0;
+}
+
+.header{
+    width:100vw;
+    background:#00AEEF;
+    color:white;
+    padding:14px 0;
+    font-size:16px;
+    font-weight:600;
+    margin-bottom:18px;
+}
+
+.header a{
+    color:white;
+    text-decoration:underline;
+}
+
+.icon{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    margin:20px auto;
+    display:block;
+}
+
+.title{ font-size:28px;font-weight:bold; }
+.members{ font-size:18px;margin:8px 0;color:#444; }
+.emoji{ font-size:22px;margin:12px 0; }
+
+.description{
+    font-size:18px;
+    line-height:1.55;
+    color:#333;
+    margin:14px auto;
+    max-width:300px;
+}
+
+.countdown{
+    font-size:24px;
+    font-weight:bold;
+    color:#d80000;
+    margin:20px 0;
+}
+
+.telegram-link{
+    background:#0088cc;
+    color:white;
+    max-width:250px;
+    padding:15px;
+    display:block;
+    margin:12px auto;
+    font-size:20px;
+    border-radius:12px;
+    font-weight:bold;
+    text-decoration:none;
+    transition:.2s;
+}
+.telegram-link:hover{ transform:scale(1.05); }
+
+.note{ font-size:14px;margin-top:10px;color:#666; }
+
+.maintained{
+    margin:25px 0;
+    font-size:18px;
+    color:#000;
+}
+.maintained a{
+    color:#007BFF !important;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+/* ------------------- Responsive ------------------- */
+@media (max-width: 600px){
+    .icon{width:120px;height:120px;}
+    .title{font-size:26px;}
+    .emoji{font-size:20px;}
+    .members{font-size:17px;}
+    .description{font-size:17px;max-width:90%;}
+    .telegram-link{font-size:18px;padding:12px;max-width:230px;}
+    .countdown{font-size:22px;}
+    .note,.maintained{font-size:15px;}
+}
+
+@media (min-width:800px){
+    .icon{width:130px;height:130px;}
+    .title{font-size:22px;}
+    .emoji{font-size:18px;}
+    .members{font-size:15px;}
+    .description{font-size:15px;max-width:350px;}
+    .telegram-link{max-width:220px;padding:12px;font-size:17px;}
+    .countdown{font-size:19px;}
+    .note{font-size:13px;}
+    .maintained{font-size:15px;}
+}
+</style>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1061943448720973');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1061943448720973&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<div class="header">
+    Don't have Telegram? 
+    <a href="https://telegram.me/+TRlJl628l-FkMWE9" target="_blank">
+        Download Telegram
+    </a>
+</div>
+
+<img src="https://ppclub.in/image/pts.jpg" class="icon" alt="Group Icon">
+
+<h2 class="title">Pts Prabhat Trading Service™
+</h2>
+
+<p class="members">47 595 subscribers</p>
+
+<p class="emoji">📈 Learn Smart. Grow Consistently.</p>
+
+<p class="description">
+    Market Knowledge | Daily Insights<br>
+    Smart Techniques For Consistent Trading Growth
+</p>
+
+<p class="countdown">Invitation closes in <span id="timer">10</span>s ⏳</p>
+
+<!-- CLEAN BUTTON (NO TRACKING) -->
+<a href="https://t.me/+KCIgGjkEPd8wNDll" class="telegram-link" target="_blank">
+   View in Telegram
+</a>
+
+<p class="note">Instant access if Telegram is installed.</p>
+<p class="maintained">Ads Managed by <a href="https://telegram.me/+TRlJl628l-FkMWE9">@Nexgroww_agency</a></p>
+
+<script>
+let sec = 10;
+const t = document.getElementById("timer");
+setInterval(()=>{
+    if(sec > 0){
+        sec--;
+        t.textContent = sec;
+    }
+},1000);
+</script>
+
+</body>
+</html>
